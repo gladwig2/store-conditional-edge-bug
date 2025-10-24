@@ -1,0 +1,11 @@
+{
+  "dockerfile_lines": [],
+  "graphs": {
+    "buggy_graph": "./graph.py:graph",
+    "working_graph": "./graph_working.py:graph"
+  },
+  "python_version": "3.11",
+  "dependencies": [
+    "."
+  ]
+}
